@@ -6,7 +6,7 @@
 Summary:	Python bindings for the GTK+2 widget set
 Name:		pygtk2.0
 Version:	2.24.0
-Release:	22
+Release:	23
 License:	LGPLv2+
 Group:		Development/GNOME and GTK+
 Url:		https://www.pygtk.org
