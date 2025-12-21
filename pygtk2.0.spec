@@ -12,6 +12,11 @@ Group:		Development/GNOME and GTK+
 Url:		https://www.pygtk.org
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/pygtk/%{url_ver}/%{oname}-%{version}.tar.bz2
 Patch0:		pygtk2.0-2.24.0-pango-leaks.patch
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gnome-common
 BuildRequires:	xsltproc
 BuildRequires:	python2-numpy-devel
