@@ -1,7 +1,7 @@
 %define url_ver %(echo %{version}|cut -d. -f1,2)
 %define oname pygtk
 %define _python_bytecompile_build  %nil
-#rpmlint wants %mklibname
+#rpmlint wants %%mklibname
 
 Summary:	Python bindings for the GTK+2 widget set
 Name:		pygtk2.0
@@ -110,7 +110,7 @@ This package contains example programs and demos for %{name}.
 
 %prep
 %setup -qn %{oname}-%{version}
-%patch0 -p1
+%patch 0 -p1
 
 %build
 export PYTHON=%{__python2}
